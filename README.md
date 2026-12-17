@@ -226,7 +226,7 @@ Learn continuously. Build boldly. Innovate with AI.
       <h3>🚀 Software Engineering Portfolio</h3>
       <p>My portfolio showcases my engineering background, skills, and projects.</p>
       <p>
-        <a href="https://github.com/albanbyamugisha/albanbyamugisha.dev">
+        <a href="https://github.com/albanbyamugisha/albanbyamugisha.github.io">
           <img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="Portfolio source code"/>
         </a>
       </p>
